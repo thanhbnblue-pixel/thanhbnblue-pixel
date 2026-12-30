@@ -1,23 +1,32 @@
-# Bùi Ngọc Thành
+# Bùi Ngọc Thành (`thanhbnblue-pixel`)
 
-**Educational Digital Architecture · Creator of [Teca OS EDU](https://teca.ai.vn)**
+**Kiến trúc Số Giáo dục · Tác giả Teca OS EDU**  
+*Educational Digital Architecture · Creator of Teca OS EDU*
 
-I design lean, privacy-first software architectures and practical AI workflows for vocational and higher education teams in Vietnam.
+Mình xây các công cụ gọn nhẹ giải quyết **những việc lặp nhàm chán nhất** trong vận hành trường học và đào tạo — ưu tiên **bảo mật tại chỗ (local-first)** và **con người giữ quyền kiểm duyệt cuối**.
 
-*(Tôi tập trung thiết kế các hệ thống số gọn nhẹ, đặt bảo vệ dữ liệu làm gốc và ứng dụng AI có kiểm soát cho khối giáo dục nghề nghiệp và đại học tại Việt Nam.)*
+> I build lean, privacy-first tools that eliminate repetitive administrative drudge work for education teams — local-first by default, with humans always keeping final approval.
 
 ---
 
-### Focus Areas / Trọng tâm
-- **System Architecture & Compliance:** RBAC `Deny-by-default`, audit trails, and structured data workflows aligned with Vietnam's digital diploma and record-digitization standards (TT 10/2026, KH 2355).
-- **Privacy-First Data Processing:** RAM-only validation with zero file retention and strict PII masking (aligned with Law 91/2025/QH15).
-- **Human-in-the-Loop AI:** Deterministic scripts first, bounded AI second — AI assists, humans approve.
+### 🔗 Kết nối · Links
+- **Chuyện nghề & Chuyện đời (Blog):** [teca.ai.vn/thanh](https://teca.ai.vn/thanh)
+- **LinkedIn:** [linkedin.com/in/bùi-ngọc-thành](https://www.linkedin.com/in/b%C3%B9i-ng%E1%BB%8Dc-th%C3%A0nh-bab23b3b9)
+- **Facebook:** [facebook.com/ngocthanh.story](https://facebook.com/ngocthanh.story/)
 
-### Featured Public Work
-- **[teca-os-edu-architecture](https://github.com/thanhbnblue-pixel/teca-os-edu-architecture)** — Public reference architecture & privacy-first design notes for **Teca OS EDU**.
-- **[teca.ai.vn/trainghiem?mode=edu](https://teca.ai.vn/trainghiem?mode=edu)** — Interactive sandbox for training data checks, RBAC simulation, and PII masking.
-- **[teca.ai.vn/security](https://teca.ai.vn/security)** — 6-layer security model and IT readiness checklist.
+---
 
-### Connect
-- **Notes & Hub:** [teca.ai.vn/thanh](https://teca.ai.vn/thanh)
-- **Background:** PTIT Alumni · Hanoi, Vietnam · Marathoner (42km)
+### 🛠️ 4 Công cụ mở · Open Education Toolkit (3-Month Roadmap)
+
+| Repo | Việc giải quyết (The Problem) | Trạng thái |
+| :--- | :--- | :---: |
+| **[`edu-sheet-guard`](https://github.com/thanhbnblue-pixel/edu-sheet-guard)** | Rà lỗi trùng mã, sai ngày sinh, thiếu cột trong bảng tính học viên **100% trên RAM trình duyệt** (không upload server). | ✅ Ready |
+| **`batch-cert-studio`** | Tạo hàng loạt chứng chỉ / giấy xác nhận từ Excel kèm mã QR tra cứu. | 🔜 Tháng 1–2 |
+| **`ai-exam-rubric-guard`** | Soạn ngân hàng câu hỏi & phiếu chấm điểm (rubric) có ràng buộc kiểm soát AI. | 🔜 Tháng 2–3 |
+| **`edu-pdf-to-clean-table`** | Bóc tách PDF/ảnh bảng điểm & sổ gốc sang Excel sạch để đối chiếu. | 🔜 Tháng 3 |
+
+---
+
+### 🏃‍♂️ Ngoài giờ code · Beyond Code
+- Cựu sinh viên **PTIT** · Hà Nội, Việt Nam.
+- **Marathon 42km:** Chạy đường dài dạy mình cách giữ nhịp bền thay vì lao nhanh rồi đuối sớm.
